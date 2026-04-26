@@ -1,39 +1,99 @@
-# Secrets — never commit
+# ── Secrets — never commit ────────────────────────────────────────
 .env
+.envrc
 client_secrets.json
 drive_token.json
 
-# Training materials — not part of the demo
+# ── Training materials — not part of the demo ─────────────────────
 agent_registry_training.pptx
 deck.md
 build_deck.py
 
-# OAuth setup utility (contains personal account info)
+# ── OAuth setup utility (contains personal account info) ──────────
 get_drive_token.py
 
-# Python
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.egg-info/
-dist/
-build/
-
-# ADK session data
+# ── ADK session data ──────────────────────────────────────────────
 .adk/
 
-# IDE
+# ── Claude ────────────────────────────────────────────────────────
+.claude/
+
+# ── IDE ───────────────────────────────────────────────────────────
 .idea/
 .vscode/
 *.iml
 
-# Claude
-.claude/
-
-# Office temp files
+# ── Office temp files ─────────────────────────────────────────────
 ~$*
 
-# macOS
+# ── macOS ─────────────────────────────────────────────────────────
 .DS_Store
+
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+MANIFEST
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Virtual environments ──────────────────────────────────────────
+.venv
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.pixi
+.pdm-python
+.pdm-build/
+__pypackages__/
+
+# ── Testing / coverage ────────────────────────────────────────────
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# ── Type checkers ─────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ── Misc tooling ──────────────────────────────────────────────────
+.pypirc
+*.spec
+*.manifest
+*.sage.py
+tempCodeRunnerFile.py
+cython_debug/
+.abstra/
+.streamlit/secrets.toml
