@@ -1,0 +1,39 @@
+# Secrets — never commit
+.env
+client_secrets.json
+drive_token.json
+
+# Training materials — not part of the demo
+agent_registry_training.pptx
+deck.md
+build_deck.py
+
+# OAuth setup utility (contains personal account info)
+get_drive_token.py
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# ADK session data
+.adk/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Claude
+.claude/
+
+# Office temp files
+~$*
+
+# macOS
+.DS_Store
